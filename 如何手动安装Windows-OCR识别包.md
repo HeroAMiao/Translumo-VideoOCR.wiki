@@ -1,4 +1,4 @@
-部分用户可能在安装 Windows OCR 时给出管理员权限心存疑虑。这里我们提供一种手动安装 Windows-OCR 的方法。
+部分用户可能对在安装 Windows OCR 时给出管理员权限心存疑虑。这里我们提供一种手动安装 Windows-OCR 的方法。
 
 首先，正常启动一次 Translumo 程序，让它生成配置文件。之后关闭程序。
 
@@ -54,7 +54,7 @@ RestartNeeded : False
     </InstalledWinOcrLanguages>
 ````
 
-你安装了几个语言包这里的Languages就填几个。目前仅支持五种语言：
+安装了几个语言包这里的Languages就填几个。目前仅支持五种语言：
 ````
 英语 English
 俄语 Russian
